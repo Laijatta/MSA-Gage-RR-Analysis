@@ -15,9 +15,9 @@ quantitative improvement recommendations.
 
 ## Executive Dashboard
 
-![MSA Executive Dashboard](images/Executive_Dashboard.png)
+![MSA Executive Dashboard](Images/Executive_Dashboard.png)
 
-[View the complete Executive Report (PDF)](reports/MSA-001_Executive_Report.pdf)
+[View the complete Executive Report (PDF)](Reports/MSA-001_Executive_Report.pdf)
 
 ## Project Objectives
 
