@@ -182,7 +182,7 @@ corrective action effectiveness.
 ## Project Files
 
 - [Complete Excel Analysis](analysis/MSA-001_Gage_RR_Final.xlsx)
-- [Raw Measurement Dataset](data/Gage_RR_Raw_Data.csv)
+- [Raw Measurement Dataset](data/Gage_RR_Raw_Data.xlsx)
 - [Executive Report](reports/MSA-001_Executive_Report.pdf)
 
 ## Study Limitations
